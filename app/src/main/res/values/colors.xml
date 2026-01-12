@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- BASIC COLORS (Added these back to fix the error) -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- BRAND COLORS -->
+    <color name="kk_blue">#0056D2</color>
+    <color name="kk_orange">#EF6614</color>
+
+    <!-- UI SEMANTIC COLORS (Light Mode) -->
+    <color name="screen_bg">#F2F4F8</color>      <!-- Light Grey for background -->
+    <color name="card_bg">#FFFFFF</color>        <!-- White for Cards -->
+    <color name="text_primary">#000000</color>   <!-- Black text -->
+    <color name="text_secondary">#757575</color> <!-- Grey text -->
+    <color name="header_text">#FFFFFF</color>    <!-- White text on Blue header -->
+    <color name="input_box_stroke">#888888</color>
+</resources>

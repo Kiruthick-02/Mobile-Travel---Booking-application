@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 20px; }
+        .container { background-color: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #009688; }
+        input, select { width: 100%; padding: 12px; margin: 8px 0; display: inline-block; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; background-color: #009688; color: white; padding: 14px 20px; margin: 8px 0; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background-color: #00796b; }
+        .confirmation { display: none; margin-top: 20px; padding: 15px; background-color: #dff0d8; color: #3c763d; border-radius: 5px; text-align: center; }
+    </style>
+    <script>
+        function bookTicket() {
+            var name = document.getElementById("name").value;
+            var dest = document.getElementById("destination").value;
+
+            if(name === "" || dest === "") {
+                alert("Please fill all details!");
+                return;
+            }
+
+            // Simulate Server Response
+            document.getElementById("formArea").style.display = "none";
+            document.getElementById("confirmArea").style.display = "block";
+            document.getElementById("msg").innerText = "Success! Ticket booked for " + name + " to " + dest + ".";
+        }
+    </script>
+</head>
+<body>
+
+<div class="container">
+    <h2>✈️ SkyHigh Travels</h2>
+
+    <div id="formArea">
+        <label>Passenger Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>From</label>
+        <select>
+            <option>Chennai</option>
+            <option>Mumbai</option>
+            <option>Delhi</option>
+            <option>Bangalore</option>
+        </select>
+
+        <label>Destination</label>
+        <select id="destination">
+            <option>Paris</option>
+            <option>London</option>
+            <option>New York</option>
+            <option>Dubai</option>
+        </select>
+
+        <label>Travel Date</label>
+        <input type="date">
+
+        <button onclick="bookTicket()">Book Ticket Now</button>
+    </div>
+
+    <div id="confirmArea" class="confirmation">
+        <h3>Booking Confirmed! ✅</h3>
+        <p id="msg"></p>
+        <button onclick="location.reload()" style="background-color: #555;">Book Another</button>
+    </div>
+</div>
+
+</body>
+</html>

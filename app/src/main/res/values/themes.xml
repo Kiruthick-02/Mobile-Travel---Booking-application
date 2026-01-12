@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TravelBooking" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/kk_blue</item>
+        <item name="colorPrimaryVariant">@color/kk_blue</item>
+        <item name="colorOnPrimary">@color/header_text</item>
+
+        <!-- UI Colors (Will auto-switch based on colors.xml) -->
+        <item name="android:windowBackground">@color/screen_bg</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Text Input Style -->
+        <item name="colorAccent">@color/kk_orange</item>
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+    </style>
+
+    <style name="Theme.TravelBooking" parent="Base.Theme.TravelBooking" />
+</resources>

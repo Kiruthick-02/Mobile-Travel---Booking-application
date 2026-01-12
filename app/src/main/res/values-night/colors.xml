@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- BASIC COLORS -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- BRAND COLORS (Adjusted for Dark Mode) -->
+    <color name="kk_blue">#1E88E5</color>       <!-- Lighter Blue -->
+    <color name="kk_orange">#FF8A50</color>     <!-- Lighter Orange -->
+
+    <!-- UI SEMANTIC COLORS (Dark Mode) -->
+    <color name="screen_bg">#121212</color>      <!-- Very Dark Grey for background -->
+    <color name="card_bg">#1E1E1E</color>        <!-- Surface Grey for Cards -->
+    <color name="text_primary">#FFFFFF</color>   <!-- White text -->
+    <color name="text_secondary">#B0B0B0</color> <!-- Light Grey text -->
+    <color name="header_text">#FFFFFF</color>    <!-- White text on Blue header -->
+    <color name="input_box_stroke">#CCCCCC</color>
+</resources>
